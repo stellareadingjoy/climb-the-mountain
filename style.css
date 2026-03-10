@@ -1,0 +1,38 @@
+body{
+  text-align:center;
+  font-family:Arial;
+  margin:0;
+  /* Mountain-themed gradient: sky to snow/ground */
+  background: linear-gradient(to top, #87CEEB 0%, #a0d8f1 50%, #f0f0f0 100%);
+}
+
+h1{
+  color:#333;
+  text-shadow: 2px 2px #fff;
+}
+
+canvas{
+  background:#d9f2ff; /* sky blue for climbing wall */
+  border:4px solid #555;
+  display:block;
+  margin: 0 auto;
+  border-radius:10px;
+}
+
+.buttons{
+  margin-top:10px;
+}
+
+button{
+  font-size:24px;
+  padding:10px;
+  margin:5px;
+  border-radius:10px;
+  background:#ffdd88;
+  border:2px solid #ccaa55;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ffcc33;
+}
